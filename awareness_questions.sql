@@ -1,0 +1,15 @@
+-- Alternative for a fresh quiz_questions table.
+USE upi_shield_db;
+INSERT INTO quiz_questions (id,question,option_a,option_b,option_c,option_d,correct_option,explanation,active) VALUES
+(1,'A buyer shows a payment screenshot. What confirms payment?','The screenshot','An authoritative provider record','A typed transaction ID','A chat message','B','Only authoritative provider or sandbox confirmation establishes payment.',1),
+(2,'Someone says scan a QR code and enter your PIN to receive money. What should you do?','Enter the PIN','Share your OTP','Decline and verify independently','Send a test payment','C','Entering a UPI PIN normally authorizes an outgoing payment.',1),
+(3,'An unexpected collect request arrives. What is safest?','Approve it','Ignore the amount','Forward your PIN','Decline unless you intended to pay','D','A collect request may authorize funds leaving your account.',1),
+(4,'A seller asks for a fee to release your refund. What next?','Pay quickly','Use verified merchant support','Share your banking password','Install remote access','B','Refunds should be checked through trusted merchant channels.',1),
+(5,'An SMS link threatens immediate account suspension. What next?','Open your official app independently','Tap the short link','Share the OTP','Reply with card details','A','Avoid unexpected links and use your known official provider app.',1),
+(6,'A caller claiming to be support asks for screen sharing. What next?','Install their app','Read out your PIN','End the call and contact official support','Approve all prompts','C','Never grant unverified callers remote access.',1),
+(7,'Which item must never be shared with a stranger?','Product name','Order number','Store opening hours','UPI PIN','D','UPI PINs are secret authorization credentials.',1),
+(8,'The payee name differs from the intended merchant. What should you do?','Stop and verify the recipient','Pay anyway','Increase the amount','Ask for a screenshot','A','Confirm recipient identity before approving a transfer.',1),
+(9,'A transaction remains pending. Should goods be released?','Always','Only after backend confirmation','If the buyer is friendly','If there is a reference number','B','Pending is not equivalent to a verified successful payment.',1),
+(10,'What is a safe response to a suspicious payment link?','Enter credentials to test it','Forward it to everyone','Avoid it and report through official channels','Install unknown software','C','Use independently verified channels to report suspicious links.',1),
+(11,'Why should a merchant calculate order totals on the server?','To prevent client amount tampering','To make screenshots nicer','To avoid receipts','To share customer PINs','A','Frontend totals can be modified, so server-side prices must be authoritative.',1),
+(12,'What should you do after suspected UPI fraud?','Wait silently','Delete all evidence','Send more money','Contact your bank/provider promptly','D','Prompt reporting through trusted channels can help limit further harm.',1);
